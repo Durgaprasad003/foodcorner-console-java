@@ -7,14 +7,14 @@ It simulates a restaurant ordering system where users can select food items and 
 This project is useful for logic building and Java practice.
 
 ## 🚀 Features
-Menu-based ordering
-Uses while loop for continuous ordering
-Uses switch for menu selection
-Calculates total bill
-User can order multiple times
+-Menu-based ordering
+-Uses while loop for continuous ordering
+-Uses switch for menu selection
+-Calculates total bill
+-User can order multiple times
 
 ## 🛠️ Concepts Used
-Java basics
+-Java basics
 while loop
 switch-case
 Scanner class
